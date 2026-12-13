@@ -74,3 +74,26 @@ build/
 
 project/target/
 project/project/target/
+
+#### Scala / SBT / Metals ####
+
+.bsp/
+.metals/
+.bloop/
+project/target/
+project/project/target/
+target/
+*.semanticdb
+build.sbt.semanticdb
+
+#### Java - fichiers de crash ####
+
+hs_err_pid*.log
+replay_pid*.log
+
+#### Fichiers temporaires ####
+
+*.tmp
+*.bak
+
+*.semanticdb
